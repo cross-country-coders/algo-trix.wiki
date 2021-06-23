@@ -5,4 +5,5 @@
 
 The software listed above is essential before proceeding further.
 
+Install Node.JS **before** Meteor, as Meteor requires Node.JS in order to run.
 ***
